@@ -5,7 +5,7 @@ function volume = ocean_simpson(x, y, z)
 %   Longitude is assumed uniform; latitude is assumed uniform in the
 %   Mercator coordinate u = ln(tan(pi/4 + phi/2)).
 
-R = 6371;                                  % km
+R = 6371;                                  
 
 % --- Same grid reconstruction as ocean.m -----------------------------
 xs = unique(x(:));
@@ -19,9 +19,9 @@ end
 Z = zeros(m1,n1);
 Z(sub2ind([m1 n1],ix,iy)) = z(:);
 
-depth = -Z/1000;                           % km, positive downward
+depth = -Z/1000;                           
 
-% --- Longitude is uniform; latitude is uniform in Mercator coordinate ---
+%% Longitude is uniform; latitude is uniform in Mercator coordinate 
 dxs = diff(xs);
 if max(abs(dxs - mean(dxs))) > 1e-3*mean(dxs)
     warning('Longitude grid is not uniformly spaced.');
@@ -46,7 +46,7 @@ volume = R^2 * (wx' * G * wy);
 end
 
 function w = simpsonWeights(n, h)
-% Composite Simpson weights for n equally spaced points, spacing h.
+%% Composite Simpson weights for n equally spaced points, spacing h.
 N = n - 1;                                 % number of intervals
 if N == 1                                  % one interval: trapezoid
     w = [h/2; h/2];
@@ -59,7 +59,7 @@ if mod(N,2) == 0                           % even: pure 1/3 rule
     w(3:2:end-2) = 2;
     w = w*h/3;
 else                                       % odd: 1/3 rule + 3/8 on last 3 intervals
-    m = n - 3;                             % points 1..m use the 1/3 rule
+    m = n - 3;                             
     if m > 1
         w1 = ones(m,1);
         w1(2:2:end-1) = 4;
