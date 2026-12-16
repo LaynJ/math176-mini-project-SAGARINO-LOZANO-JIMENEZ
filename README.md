@@ -26,9 +26,13 @@ The Command Window will print the estimated water volumes (km^3), execution time
 Expected output on the dataset (1215606 points):
 
 1215606 points, lon 34.300..35.091, lat -60.250..-60.020
+
 Trapezoid: 5906.272550 km^3  (0.116 s)
+
 Simpson  : 5906.272549 km^3  (0.104 s)
+
 Abs diff : 2.313263e-07 km^3
+
 Rel diff : 3.916621e-09 %
 
 
