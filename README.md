@@ -33,6 +33,4 @@ Rel diff : 3.916621e-09 %
 
 
 Authors:
-Lian C. Jimenez
-Karla Christine V. Lozano
-Stephanie Sagarino
+Lian C. Jimenez, Karla Christine V. Lozano, Stephanie Sagarino
