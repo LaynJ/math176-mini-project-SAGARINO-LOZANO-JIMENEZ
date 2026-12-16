@@ -16,7 +16,7 @@ List of Files:
 
 How to Run:
 
-Download and extract this repository and make sure all files are in the same folder.
+1. Download and extract this repository and make sure all files are in the same folder.
 
 2. Open MatLab and set that folder as your Current Folder.
 
@@ -33,9 +33,6 @@ Rel diff : 3.916621e-09 %
 
 
 Authors:
-
 Lian C. Jimenez
-
 Karla Christine V. Lozano
-
 Stephanie Sagarino
